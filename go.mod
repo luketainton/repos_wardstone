@@ -8,7 +8,7 @@ require (
 	github.com/go-jose/go-jose/v4 v4.1.9
 	github.com/google/uuid v1.6.0
 	github.com/russellhaering/goxmldsig v1.6.1
-	github.com/zitadel/oidc/v3 v3.53.2
+	github.com/zitadel/oidc/v3 v3.55.1
 	modernc.org/sqlite v1.64.0
 	software.sslmate.com/src/go-pkcs12 v0.8.0
 )
