@@ -4,7 +4,7 @@ go 1.27.5
 
 require (
 	github.com/beevik/etree v1.8.1
-	github.com/crewjam/saml v0.6.3
+	github.com/crewjam/saml v0.6.4
 	github.com/go-jose/go-jose/v4 v4.1.9
 	github.com/google/uuid v1.6.0
 	github.com/russellhaering/goxmldsig v1.6.1
@@ -14,6 +14,7 @@ require (
 )
 
 require (
+	code.dny.dev/ssrf v0.3.0 // indirect
 	github.com/bmatcuk/doublestar/v4 v4.10.7 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
 	github.com/dustin/go-humanize v1.1.0 // indirect
